@@ -1,0 +1,87 @@
+<!-- transition,transistion-duration,transistion-delay,transiston-timing -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+           body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            flex-direction: column;
+            font-family: Arial, sans-serif;
+            background-color: #585555;
+        }
+        h2{
+            text-align: center;
+            text-transform: capitalize;
+            color:blue
+        }
+        .button-container {
+            display: flex;
+            gap: 20px; 
+        }
+        .btn {
+            background-color: #7d4caf;
+            color: white;
+            padding: 15px 30px;
+            border: none;
+            cursor: pointer;
+            font-size: 16px;
+            transition: background-color 1s ease, width 0.5s ease-in-out;
+        }
+
+        /* Hover state */
+        .btn:hover {
+            background-color: #3e8e41;
+            font-size: 16px;
+            width: 200px;
+        }
+        .btn-delay {
+            background-color: #FF5733;
+            color: white;
+            padding: 15px 30px;
+            border: none;
+            cursor: pointer;
+            font-size: 16px;
+            transition: background-color 1s ease, width 1s ease-in-out;
+            transition-delay: 0.5s; /* Wait 0.5 seconds before starting */
+        }
+
+        .btn-delay:hover {
+            background-color: #00c707;
+            width: 200px;
+        }
+        .btn-click{
+            background-color: #4CAF50;
+            color: white;
+            cursor: pointer;
+            font-size: 16px;
+            transition: width 1s cubic-bezier(0.68, -0.55, 0.27, 1.55),background-color 1s ease; 
+            width: 150px;
+        }
+        .btn-click:active {
+            width: 250px;
+            background-color:red;
+        }
+
+    </style>
+</head>
+<body>
+    <h2>Button Transition Example</h2>
+
+    <div class="button-container">
+        <!-- Button with transition on hover -->
+        <button class="btn">Hover Me</button>
+
+        <!-- Button with a transition delay -->
+        <button class="btn-delay">Hover With Delay</button>
+        
+        <!-- Button with a cubic beizer -->
+        <button class="btn-click">click me!!</button>
+    </div>
+</body>
+</html>

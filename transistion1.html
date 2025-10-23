@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Width and Height Transition</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background-color: #f0f0f0;
+        }
+
+        .box {
+            /*transistion-delay,transition-time,transistion-timing-function:ease,ease-in,linear,cubic beizer*/
+            width: 100px;
+            height: 100px;
+            background-color: lightblue;
+            transition: width 0.5s, height 0.5,background-color 0.5s;
+           /* transition: all 2s ease-in-out;  */
+            transition-delay: 0.3s; 
+            /* transition: all 1s steps(10);  */
+            transition: cubic-bezier(.2,.74,.83,.67);
+        }
+
+
+        .box:hover {
+            width: 200px;
+            height: 200px;
+            background-color: green;
+            border: 5px solid red;
+        }
+    </style>
+</head>
+<body>
+
+<div class="box"></div>
+
+</body>
+</html>

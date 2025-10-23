@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Units Example</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        /* Heading using px (pixels) */
+        h1 {
+            font-size: 50px; /* Absolute size */
+            color: #333;
+            text-align: center;
+        }
+
+        /* Subheading using em (relative to parent font size) */
+        h2 {
+            font-size: 2em; /* 2 times the font size of the parent (in this case body) *2*16==32 px*/
+            color: #555;
+            text-align: left;
+        }
+
+        /* Paragraph using rem (relative to root font size) */
+        p {
+            font-size: 1.5rem; /* Relative to the root <html> font size */
+            line-height: 1.6; /* Spacing between lines */
+            color: #777;
+        }
+
+        /* Text using percentage (relative to parent font size) */
+        .percent-text {
+            font-size: 120%; /* 120% of the parent element's font size */
+            color: #999;
+        }
+    </style>
+</head>
+<body>
+    <h1>Heading with PX Units</h1>
+    <h2>Subheading with EM Units</h2>
+    <p>
+        This paragraph is using REM units, which are relative to the root element’s font size. 
+        REM units help maintain consistent font sizes across a webpage. 
+        <span class="percent-text">This text is using percentage-based units</span>, which adjust according to the parent element's font size.
+    </p>
+</body>
+</html>
