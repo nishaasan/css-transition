@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Animated Background</title>
+    <style>
+      * {
+        padding: 0;
+        margin: 0;
+      }
+      body {
+        width: 100vw;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: linear-gradient(
+          90deg,
+          rgba(187, 133, 205, 1) 0%,
+          rgba(116, 107, 217, 1) 51%,
+          rgba(81, 124, 175, 1) 100%
+        );
+        background-size: 200% 200%; /* Increased size for smooth animation */
+        animation: animate 4s ease infinite; /* Slower for better visibility */
+      }
+
+      @keyframes animate {
+        0% {
+          background-position: 0%;
+        }
+        50% {
+          background-position: 100%;
+        }
+        100% {
+          background-position: 0%;
+        }
+      }
+      .center-content {
+        font-size: 3rem;
+        color: white;
+        padding: 20px;
+        background-color: rgba(0, 0, 0, 0.5);
+        border-radius: 10px;
+        animation: animateContent 3s ease-in-out infinite;
+      }
+      @keyframes animateContent {
+        0% {
+          transform: scale(1);
+        }
+        50% {
+          transform: scale(1.2);
+        }
+        100% {
+          transform: scale(1);
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="center-content">
+        Welcome to My Site
+      </div>
+  </body>
+</html>

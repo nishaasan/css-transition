@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Styled Content with Background Image</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      /* Sidebar styling */
+      .sidebar {
+        width: 250px;
+        height: 100vh;
+        position: fixed;
+        top: 0;
+        left: 0;
+        background: linear-gradient(45deg, #999696, #555, #333);
+        background-size: 200% 200%;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        animation: gradientShift 10s ease infinite, slideIn 0.5s ease-in-out;
+      }
+
+      @keyframes gradientShift {
+        0% {
+          background-position: 0% 50%;
+        }
+        50% {
+          background-position: 100% 50%;
+        }
+        100% {
+          background-position: 0% 50%;
+        }
+      }
+
+      @keyframes slideIn {
+        from {
+          transform: translateX(-100%);
+        }
+        to {
+          transform: translateX(0);
+        }
+      }
+
+     
+      .content {
+        margin-left: 250px;
+        padding: 20px;
+        background: url('bg1.jpeg') no-repeat center center/cover;
+        animation: imageAnimation 15s ease-in-out infinite;
+        border-radius: 10px;
+        color: white;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      }
+
+      @keyframes imageAnimation {
+        0% {
+          background-position: 0% 50%;
+        }
+        50% {
+          background-position: 100% 50%;
+        }
+        100% {
+          background-position: 0% 50%;
+        }
+      }
+
+      .logo {
+        padding: 10px;
+        font-size: 30px;
+        text-transform: uppercase;
+        font-weight: 600;
+        margin-bottom: 20px;
+        margin-left: 10px;
+        color: white;
+      }
+
+      .navbar ul {
+        list-style: none;
+        margin-left: 10px;
+      }
+      .navbar ul li {
+        display: block;
+        height: 40px;
+        padding: 10px 10px;
+        line-height: 40px;
+        cursor: pointer;
+      }
+      .navbar ul li a:hover {
+        background-color: #ccc;
+      }
+      .navbar ul li a {
+        color: white;
+        font-weight: 400;
+      }
+
+      .footer {
+        background-color: #666;
+        color: white;
+        height: 80px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 10px;
+        text-align: center;
+      }
+
+      h2 {
+        background: linear-gradient(45deg, #333, #555, #999696);
+        background-size: 200% 200%;
+        color: white;
+        padding: 10px;
+        border-radius: 5px;
+        margin-bottom: 20px;
+        text-align: center;
+        font-family: Arial, sans-serif;
+        animation: headingGradient 5s ease infinite, fadeIn 0.5s ease-in;
+        transition: transform 0.3s ease;
+      }
+
+      @keyframes headingGradient {
+        0% {
+          background-position: 0% 50%;
+        }
+        50% {
+          background-position: 100% 50%;
+        }
+        100% {
+          background-position: 0% 50%;
+        }
+      }
+
+      h2:hover {
+        transform: scale(1.05);
+      }
+
+      @keyframes fadeIn {
+        from {
+          opacity: 0;
+        }
+        to {
+          opacity: 1;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="sidebar">
+      <div>
+        <div class="logo">Lorem</div>
+        <div class="navbar">
+          <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Contact Us</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer">
+        <p>&copy; 2022 My Awesome Website | All Rights Reserved</p>
+      </div>
+    </div>
+
+    <div class="content">
+      <h2>Lorem Ipsum...</h2>
+      <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Commodi consequuntur nesciunt ipsa quidem molestias nihil quam maxime cupiditate, et inventore minima. Perferendis, corporis rerum. In itaque minima adipisci. Ea molestias odio atque tenetur blanditiis animi velit? Ea praesentium doloremque non exercitationem repellendus ipsum et itaque consequatur beatae, necessitatibus inventore temporibus, obcaecati sint debitis aliquam, autem perspiciatis? Reprehenderit id quidem libero quas, corrupti officiis quam quaerat quasi obcaecati neque mollitia. Excepturi in accusantium mollitia nihil dolorum provident, numquam eaque doloremque optio ipsam tenetur, tempora ex tempore nostrum qui, atque laudantium cumque iure minus consequuntur maiores enim delectus fugiat molestiae! Minima maiores quasi voluptatum similique ipsum incidunt consequatur cupiditate ab consectetur placeat veritatis dolorum, fuga exercitationem laudantium quos nisi quo aliquam sed, asperiores excepturi consequuntur doloremque harum possimus rem. Suscipit velit ex necessitatibus quisquam ea possimus error hic odio, dolore id magnam asperiores aut, laudantium tempora ad? Dolorum animi alias soluta explicabo sapiente dicta, similique ipsam error praesentium doloremque iusto voluptas impedit aspernatur, repellat placeat necessitatibus? Dignissimos ea deserunt nemo maxime provident assumenda, reiciendis suscipit hic, ad rerum velit eveniet vero reprehenderit, exercitationem ut! Officia, autem minima! Repellat ipsum, sapiente, pariatur adipisci excepturi aliquam optio officiis nemo esse ipsam rem asperiores fuga eos assumenda possimus repellendus vero. Minus doloremque expedita magni natus debitis repellendus, laboriosam nam explicabo perferendis placeat soluta minima sapiente, doloribus aliquam ullam fugiat odio nemo consectetur voluptate tempora ducimus! Ipsum provident voluptate in. Alias id nam, amet enim unde nemo quo. Labore ex quo, vel accusantium asperiores sed harum soluta provident, doloremque architecto voluptatibus dolorum eius deleniti expedita earum dignissimos minus beatae! Sit, eum totam tempore similique consequuntur provident assumenda et dolorem. Reprehenderit amet blanditiis vel, inventore aliquid vitae voluptates quibusdam harum ad aspernatur ab! Perferendis, consequuntur obcaecati deserunt dolore, nobis id magnam, officiis consectetur sed repellat suscipit architecto! Veritatis magni corrupti optio alias perferendis ullam at consequuntur unde assumenda est, ratione qui incidunt hic odio blanditiis non debitis commodi repellat! Dolores ducimus dolorem perferendis, beatae ipsa delectus sit culpa numquam corrupti dolorum, nisi enim laborum explicabo nulla rem! Explicabo voluptatem repudiandae ipsum perspiciatis incidunt suscipit id dolorum, tenetur expedita sapiente, consectetur ipsam. Repellendus necessitatibus tempore iste maxime vel omnis soluta consequuntur, possimus cum? Quam ex eius asperiores eveniet! Laboriosam maiores consectetur, nobis eligendi consequatur vel eveniet, quae aliquam aspernatur expedita cumque soluta ut animi sit amet dolores porro. Et nulla dolore accusantium, fugit quis doloribus adipisci voluptates id animi est aperiam inventore! Quaerat repellat iusto tempore distinctio animi quibusdam laboriosam hic, velit culpa rerum voluptates modi saepe temporibus possimus doloremque expedita quia magnam, sunt ab. Nisi corrupti, dicta enim assumenda officia omnis quos itaque veniam repellat placeat sapiente commodi dignissimos iusto, tempora est officiis consequuntur eius impedit aperiam, doloribus quod nostrum dolorum. Aut corrupti voluptatum earum repellat, ducimus magnam perferendis, similique laborum neque necessitatibus dolore! Assumenda, omnis eaque neque aliquid eligendi dolorum vero, voluptatum excepturi rerum ut magnam sit culpa, impedit corporis aspernatur nisi corrupti distinctio facere. Inventore dolorum non aspernatur quisquam hic aperiam quibusdam delectus eos, animi quaerat vitae quae repellendus libero odit excepturi fuga labore illo id voluptate! Voluptas quibusdam hic earum accusantium alias modi dicta, enim autem error quisquam provident beatae sunt animi harum ut voluptatibus omnis iste consequatur ipsa porro maxime excepturi est debitis. Sequi vero soluta eveniet recusandae a provident minus molestiae illum, animi perspiciatis molestias quis? Molestiae nam repudiandae adipisci. Ipsa et iusto tempore voluptatem quam amet impedit nemo odio error voluptates natus quisquam eveniet dolores adipisci qui, ducimus, sequi doloribus quo? Ex, commodi cupiditate. Modi est molestias perspiciatis adipisci nisi nobis quisquam repellat eos molestiae, consequuntur quasi quos neque totam. Soluta sapiente quasi ex ducimus! Cupiditate, autem accusantium consequuntur voluptatem commodi provident laborum quod, recusandae natus aliquid incidunt ipsa omnis? Suscipit esse minima officia accusamus laboriosam. Neque soluta laudantium magnam facere, asperiores natus saepe inventore maxime! Voluptas praesentium quisquam temporibus quasi aspernatur sequi explicabo voluptates, similique odio! Inventore expedita beatae harum minus repellendus ab quasi delectus saepe voluptas neque veritatis at recusandae officia deserunt, asperiores nihil tempore voluptatibus dolorum illo vero, consectetur reiciendis. Magni voluptates quisquam, incidunt minima, nulla blanditiis iste obcaecati modi similique esse consectetur distinctio corporis. Ducimus, sequi vero. Fugit hic atque tempora dolorem ex, nobis ea non provident voluptates expedita, veritatis cum quo. Quis, quaerat porro sequi maxime perspiciatis accusamus dolorem nihil totam quisquam! Fugit inventore sit nemo sed nesciunt facere dolor impedit, consequatur neque cumque explicabo labore voluptas, libero architecto. Cumque totam possimus culpa optio reiciendis tempora, aliquam voluptas obcaecati illo, hic inventore quasi dicta quas dolore quam illum. Corporis omnis libero alias fugit doloribus, maiores reiciendis. Pariatur, commodi consectetur quibusdam accusantium atque dolorum blanditiis optio, molestias ullam deserunt enim voluptatibus possimus aperiam nulla ipsum amet eius assumenda? Optio laboriosam magni ullam, veniam rerum assumenda porro cumque, accusantium, earum tenetur provident incidunt molestiae ut id laudantium velit delectus iste quibusdam. Libero sit et voluptatem tempora tempore iure sapiente commodi hic quibusdam provident voluptas placeat voluptatum, assumenda laboriosam exercitationem non nam? Eos laborum nobis, architecto, adipisci voluptate sit aliquid ipsa accusamus cumque quaerat qui accusantium! Corrupti explicabo dolore, inventore perferendis quam officiis deserunt nulla? Fugit vero necessitatibus unde saepe modi deserunt expedita dicta tenetur maiores commodi impedit porro deleniti assumenda molestias voluptas, ex aut quisquam, beatae et aspernatur ipsum suscipit error rerum? Tenetur quo libero, quibusdam reiciendis dolorem distinctio odit repellat! Illo excepturi magni mollitia, animi temporibus laboriosam? Omnis, odio doloremque? Beatae culpa reiciendis, natus odio eius deleniti doloremque. Sapiente, nesciunt quibusdam nostrum quas voluptate et quis tenetur sit earum dolorem. Commodi, laborum. Impedit itaque recusandae sequi placeat repellendus repudiandae vero, quasi incidunt, eius quidem dolor rerum eos in laudantium corporis reiciendis doloribus consequatur sed consectetur a expedita? Cumque saepe necessitatibus aut totam excepturi ea aliquid. Neque quisquam officiis autem commodi iure porro quo ad, voluptas distinctio nihil vitae aperiam veniam. Explicabo pariatur cum velit culpa perferendis sunt ipsum itaque expedita rerum porro natus quo temporibus totam vel odio, repudiandae iste laborum eos in! Laboriosam illum ratione atque provident, quam nam ea in, voluptates, facilis voluptatem quibusdam assumenda!
+      </p>
+    </div>
+  </body>
+</html>
